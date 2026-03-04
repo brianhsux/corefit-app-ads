@@ -1,0 +1,3 @@
+# app-ads.txt for your app
+google.com, pub-6481271799327768, DIRECT, f08c47fec0942fa0
+
